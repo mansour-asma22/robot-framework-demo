@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.9.13 on win32)" generated="2026-05-20T18:47:38.292516" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\Users\manso\robot-framework\tests">
+<suite id="s1-s1" name="Google Test" source="C:\Users\manso\robot-framework\tests\google_test.robot">
+<test id="s1-s1-t1" name="Open Google And Verify Title" line="8">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-20T18:47:38.485766" level="INFO">Opening browser 'chrome' to base url 'https://www.google.com'.</msg>
+<arg>${URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-20T18:47:38.485766" elapsed="1.673300"/>
+</kw>
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2026-05-20T18:47:40.163360" level="INFO">Page title is 'Google'.</msg>
+<arg>Google</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2026-05-20T18:47:40.159066" elapsed="0.004294"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-20T18:47:40.163360" elapsed="2.142338"/>
+</kw>
+<status status="PASS" start="2026-05-20T18:47:38.474786" elapsed="3.830912"/>
+</test>
+<status status="PASS" start="2026-05-20T18:47:38.318330" elapsed="3.989837"/>
+</suite>
+<suite id="s1-s2" name="Login Test" source="C:\Users\manso\robot-framework\tests\login_test.robot">
+<test id="s1-s2-t1" name="Valid Login Test" line="8">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-20T18:47:42.308167" level="INFO">Opening browser 'chrome' to base url 'https://the-internet.herokuapp.com/login'.</msg>
+<arg>${URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-20T18:47:42.308167" elapsed="2.433915"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-20T18:47:44.742082" level="INFO">Typing text 'tomsmith' into text field 'id=username'.</msg>
+<arg>id=username</arg>
+<arg>tomsmith</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T18:47:44.742082" elapsed="0.076843"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-20T18:47:44.818925" level="INFO">Typing text 'SuperSecretPassword!' into text field 'id=password'.</msg>
+<arg>id=password</arg>
+<arg>SuperSecretPassword!</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T18:47:44.818925" elapsed="0.064237"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-20T18:47:44.885271" level="INFO">Clicking button 'xpath=//button[@type="submit"]'.</msg>
+<arg>xpath=//button[@type="submit"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T18:47:44.884505" elapsed="0.304656"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Secure Area</arg>
+<arg>5s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-05-20T18:47:45.189161" elapsed="0.015854"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-20T18:47:45.206018" elapsed="2.117307"/>
+</kw>
+<status status="PASS" start="2026-05-20T18:47:42.308167" elapsed="5.015158"/>
+</test>
+<status status="PASS" start="2026-05-20T18:47:42.308167" elapsed="5.019028"/>
+</suite>
+<status status="PASS" start="2026-05-20T18:47:38.295774" elapsed="9.031421"/>
+</suite>
+<statistics>
+<total>
+<stat pass="2" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="2" fail="0" skip="0">Tests</stat>
+<stat name="Google Test" id="s1-s1" pass="1" fail="0" skip="0">Tests.Google Test</stat>
+<stat name="Login Test" id="s1-s2" pass="1" fail="0" skip="0">Tests.Login Test</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
